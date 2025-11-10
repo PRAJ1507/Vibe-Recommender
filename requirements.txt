@@ -1,0 +1,8 @@
+dotenv>=0.9.9
+jupyter>=1.1.1
+numpy>=2.3.4
+openai>=2.7.1
+pandas>=2.3.3
+pinecone>=7.3.0
+pinecone-client>=6.0.0
+scikit-learn>=1.7.2
